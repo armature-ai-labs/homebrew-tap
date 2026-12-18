@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: Apache-2.0
 cask "geas" do
-  version "0.1.2"
-  sha256 "152ad0fbfd7846d5a51712c20c0a23ef1f9a819b18cb94fa55dbbe3941059867"
+  version "0.1.3"
+  sha256 "0d10ac21589afac1553f89271e4890d8819c33d3f032b07c093013c422a9c926"
 
   url "https://github.com/armature-ai-labs/geas/releases/download/v#{version}/Geas-#{version}-macos-arm64.dmg"
   name "Geas"
