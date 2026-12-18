@@ -2,22 +2,23 @@
 class Geas < Formula
   desc "Train, simulate and serve robot models on Apple silicon"
   homepage "https://github.com/armature-ai-labs/geas"
-  version "0.1.2"
   license "Apache-2.0"
 
+  depends_on "uv"
+
   on_macos do
-    depends_on arch: :arm64
-    url "https://github.com/armature-ai-labs/geas/releases/download/v0.1.2/geas-0.1.2-macos-arm64.tar.gz"
-    sha256 "93a0bd5a407b3407d3b7e6c55a1fda5f3c92dcfcfb251c88c83a605fd5601c8c"
+    on_arm do
+      url "https://github.com/armature-ai-labs/geas/releases/download/v0.1.2/geas-0.1.2-macos-arm64.tar.gz"
+      sha256 "93a0bd5a407b3407d3b7e6c55a1fda5f3c92dcfcfb251c88c83a605fd5601c8c"
+    end
   end
 
   on_linux do
-    depends_on arch: :x86_64
-    url "https://github.com/armature-ai-labs/geas/releases/download/v0.1.2/geas-0.1.2-linux-x86_64.tar.gz"
-    sha256 "402104fa4cde8a45dc6e7b7be978c8b5d2f968b13455d4b4de66cafc6a23c0ec"
+    on_intel do
+      url "https://github.com/armature-ai-labs/geas/releases/download/v0.1.2/geas-0.1.2-linux-x86_64.tar.gz"
+      sha256 "402104fa4cde8a45dc6e7b7be978c8b5d2f968b13455d4b4de66cafc6a23c0ec"
+    end
   end
-
-  depends_on "uv"
 
   def install
     # The release bundle is a whole Geas workspace (sources, configs, scripts) plus the prebuilt
