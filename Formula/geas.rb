@@ -29,10 +29,9 @@ class Geas < Formula
 
   def caveats
     <<~EOS
-      Geas keeps runs and Python environments in a workspace you can write to. Create one once:
-        cp -R #{opt_libexec} ~/geas && chmod -R u+w ~/geas
-        ~/geas/scripts/setup.sh      # --no-torch skips the 2 GB PyTorch env; --serve adds geas serve
-      Then run geas inside ~/geas, or set GEAS_ROOT=~/geas.
+      Geas keeps runs and Python environments in a workspace you can write to. Create it once:
+        geas init            # ~/geas; --no-torch skips the 2 GB PyTorch env, --serve adds geas serve
+      geas then finds ~/geas from any folder.
 
       The desktop app (signed and notarised):
         brew install --cask armature-ai-labs/tap/geas

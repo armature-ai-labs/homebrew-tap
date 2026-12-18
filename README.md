@@ -5,11 +5,10 @@ brew install armature-ai-labs/tap/geas          # geas CLI and its workspace (ma
 brew install --cask armature-ai-labs/tap/geas   # Geas desktop app (macOS, Apple silicon)
 ```
 
-After installing the CLI, create your workspace once (the formula prints this too):
+After installing the CLI, create your workspace once (in ~/geas; geas finds it from any folder):
 
 ```bash
-cp -R "$(brew --prefix geas)/libexec" ~/geas && chmod -R u+w ~/geas
-~/geas/scripts/setup.sh
+geas init
 ```
 
 Geas: https://github.com/armature-ai-labs/geas (Apache-2.0). The app is signed with a Developer ID
