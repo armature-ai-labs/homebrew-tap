@@ -8,15 +8,15 @@ class Geas < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/armature-ai-labs/geas/releases/download/v0.1.3/geas-0.1.3-macos-arm64.tar.gz"
-      sha256 "6550b3480353c4bf3d7ebffd9b6d4694e0de97b5ca731ee640c3d5eeb576d667"
+      url "https://github.com/armature-ai-labs/geas/releases/download/v0.2.0/geas-0.2.0-macos-arm64.tar.gz"
+      sha256 "c78258ca73d1789b79525cc29f9ff5df3db88685e81060de61a1481060ffe618"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/armature-ai-labs/geas/releases/download/v0.1.3/geas-0.1.3-linux-x86_64.tar.gz"
-      sha256 "a7da90b7a4b7c6b6a366c2d251351d49e53de180af03a403edc271720015e27e"
+      url "https://github.com/armature-ai-labs/geas/releases/download/v0.2.0/geas-0.2.0-linux-x86_64.tar.gz"
+      sha256 "2440d4c4bd4c992378d05b1707dbb8073be69f23e836fc72d7e47c062c9e1ae2"
     end
   end
 
